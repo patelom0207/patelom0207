@@ -1,7 +1,7 @@
 # Om Patel
 
 
-Aspiring **Software Engineer/Quantitative Developer** pursuing Computer Science at UIUC🎓
+Aspiring **Software Developer** pursuing Computer Science at UIUC🎓
 ---
 ### Programming Languages:
 ![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue)
