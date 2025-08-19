@@ -1,7 +1,4 @@
-# Om Patel
-
-
-Aspiring **Software Developer** pursuing Computer Science at UIUC🎓
+# Om Patel | Computer Science @ UIUC🎓
 ---
 ### Programming Languages:
 ![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue)
