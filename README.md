@@ -48,15 +48,6 @@ I enjoy building software that combines intelligent systems with scalable infras
 
 ---
 
-## 📚 Currently Learning
-
-- Advanced Data Structures & Algorithms (C++)
-- Distributed Systems
-- Machine Learning
-- Quantitative Finance
-
----
-
 ## 📫 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/om-b-patel)
