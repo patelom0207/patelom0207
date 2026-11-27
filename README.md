@@ -8,22 +8,6 @@ I like building software that pairs intelligent systems with reliable infrastruc
 
 ---
 
-## 🚀 Featured Projects
-
-### 🧬 Proteus: AI Agent That Builds Chrome Extensions
-- An AI coding agent that writes Chrome extensions and **hot-reloads them into your browser in real time**, usually within 1-2 prompts
-- **Graph RAG** over the extension codebase: GPT-5-Nano extracts entities and relationships into a **NetworkX** graph, and retrieval combines **NVIDIA embeddings** (cosine similarity) with graph proximity
-- Pulls **live browser context over WebSocket** and acts through a sandboxed terminal, linter, testing sandbox, and code editor
-- A secondary model extracts rules and memories from each conversation so later sessions pick up where they left off
-- Built for friends: a time-based YouTube filter, an Outlook spam cleaner, and a custom ad blocker
-
-### 🏛️ Phi Chi Theta Point Tracker
-- Full-stack web app built with **Next.js, TypeScript, PostgreSQL, and Prisma**, replacing a manual spreadsheet point system
-- **Live and used by all 150+ chapter members**, with role-based access control, per-category requirement tracking, and an event logging dashboard
-- Led a **10-person student dev team**, running full-stack workshops to onboard new developers before splitting work across UI, auth, and the database schema
-
----
-
 ## 💻 Languages
 
 ![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue)
