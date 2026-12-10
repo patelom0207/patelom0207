@@ -1,7 +1,7 @@
 # Hi, I'm Om Patel 👋
 
 🎓 Computer Science @ UIUC  
-💼 Previously: Software Engineer Intern @ State Farm and PreSearch, Radar Development Intern @ MIT Lincoln Laboratory  
+💼 Previously: Software Engineer Intern @ State Farm and PreSearch 
 🚀 Interested in AI systems, distributed backend development, and quantitative software engineering
 
 I like building software that pairs intelligent systems with reliable infrastructure, from event-driven AWS pipelines to AI agents that write and ship code.
